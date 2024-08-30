@@ -22,7 +22,7 @@ Version 0.1 - Now planned for September 2024
 
 Version 0.2 - Later in 2024?
 
-* 'Expression' class and usage.
+* `Expression` class and usage.
 * `Repeat` class.
 * `Find` class.
 
