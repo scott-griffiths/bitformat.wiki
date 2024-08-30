@@ -13,6 +13,7 @@ Version 0.1 - Now planned for September 2024
 * `float`, `int`, `uint`, `hex`, `oct`, `bin`, `bytes`, `bool` dtypes.
 * Remove unneeded exception types.
 * `pack` and `unpack` methods for `Bits`.
+* Endianness modifiers for dtypes.
 
 
 
@@ -23,7 +24,6 @@ Version 0.2 - Later in 2024?
 
 * `Repeat` class.
 * `Find` class.
-* Endianness modifiers for dtypes.
 
 
 ### Later additions
