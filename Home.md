@@ -4,7 +4,7 @@ All dates and features are very subject to change!
 
 ### Minimal Viable Product
 
-Version 0.1 - Now planned for September 2024
+Version 0.1 - Now done :tada: in September 2024
 
 * New immutable `Bits` class.
 * `Dtype` class.
@@ -22,6 +22,7 @@ Version 0.1 - Now planned for September 2024
 
 Version 0.2 - Later in 2024?
 
+* Improve documentation and testing.
 * `Expression` class and usage.
 * `Repeat` class.
 * `Find` class.
