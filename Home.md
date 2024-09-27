@@ -33,6 +33,7 @@ Version 0.2 - Later in 2024?
 * Exotic float types.
 * Bit reading class / methods.
 * Bit reverse modifier for dtypes?
+* LSB0 mode.
 * User defined types?
 
 ### Possible new features:
