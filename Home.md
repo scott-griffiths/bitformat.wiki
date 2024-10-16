@@ -42,6 +42,7 @@ Version 0.2 - Later in 2024?
 * `Array.pack(dtype, list)` method. This is essentially just the `__init__` method, but nice symmetry with Bits.
 * `FieldType.parse` should take a `**kwargs`. Not very useful until expressions are available.
 * `Enum` class that allows bit values to be named in a Field.
+* `split_at` method for `Bits`. Returns tuple of two `Bits` split at a given bit position. Should not involve any copying.
 
 ### Not planned
 
