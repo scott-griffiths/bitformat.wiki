@@ -18,11 +18,16 @@ Version 0.1 - Now done :tada: in September 2024
 
 
 
-### Next target
+### Next targets
 
-Version 0.2 - Later in 2024?
+Version 0.2 - Q1 2025?
 
 * Improve documentation and testing.
+* Replace core with Rust library.
+* Reader class.
+
+Version 0.3 - later in 2025?
+
 * `Expression` class and usage.
 * `Repeat` class.
 * `Find` class.
@@ -31,20 +36,19 @@ Version 0.2 - Later in 2024?
 ### Later additions
 
 * Exotic float types.
-* Bit reading class / methods.
 * Bit reverse modifier for dtypes?
 * LSB0 mode.
 * User defined types?
 
 ### Possible new features:
 * Allow a new dtype to be specified in `Array.unpack`. Keep the Array's current dtype as the default.
-* `Array.zeros(dtype, n)` method, to match `Bits.zeros`. Don't think we really need `Array.ones`.
-* `Array.pack(dtype, list)` method. This is essentially just the `__init__` method, but nice symmetry with Bits.
+* `Array.from_zeros(dtype, n)` method, to match `Bits.from_zeros`. Don't think we really need `Array.from_ones`.
+* `Array.from_dtype(dtype, list)` method. This is essentially just the `__init__` method, but nice symmetry with Bits.
 * `FieldType.parse` should take a `**kwargs`. Not very useful until expressions are available.
 * `Enum` class that allows bit values to be named in a Field.
 * `split_at` method for `Bits`. Returns tuple of two `Bits` split at a given bit position. Should not involve any copying.
 
-### Not planned
+### *Not* planned
 
 * Exponential Golomb types.
 * Explicit file support.
