@@ -20,17 +20,19 @@ Version 0.1 - Now done :tada: in September 2024
 
 ### Next targets
 
-Version 0.2 - Q1 2025?
+Version 0.2 - Done :tada: in Q1 2025
 
 * Improve documentation and testing.
 * Replace core with Rust library.
 * Reader class.
 
-Version 0.3 - later in 2025?
+Version 0.3 - Q2 2025?
 
+* Better platform coverage for Python wheels on PyPI.
+* More `Dtype` classes and functionality.
 * `Expression` class and usage.
 * `Repeat` class.
-* `Find` class.
+* `If` / `Else` class.
 
 
 ### Later additions
