@@ -26,14 +26,18 @@ Version 0.2 - Done :tada: in Q1 2025
 * Replace core with Rust library.
 * Reader class.
 
-Version 0.3 - Q2 2025?
+Version 0.3 / 0.4 - Done :tada: Q2 2025.
 
-* Better platform coverage for Python wheels on PyPI.
 * More `Dtype` classes and functionality.
 * `Expression` class and usage.
 * `Repeat` class.
 * `If` / `Else` class.
 
+Version 0.5 - Q3 2025?
+
+* `MutableBits` class.
+* Better performance.
+* Better platform coverage for Python wheels on PyPI.
 
 ### Later additions
 
@@ -51,6 +55,8 @@ Version 0.3 - Q2 2025?
 * `split_at` method for `Bits`. Returns tuple of two `Bits` split at a given bit position. Should not involve any copying.
 
 ### *Not* planned
+
+Some features that are in bitstring, but are not planned for bitformat:
 
 * Exponential Golomb types.
 * Explicit file support.
